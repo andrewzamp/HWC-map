@@ -1,10 +1,10 @@
 {
  "type": "FeatureCollection",
  "metadata": {
-  "generated_at": "2026-11-27T18:27:39+00:00",
-  "n_articles": 67,
-  "n_articles_processed": 67,
-  "n_articles_not_events": 56,
+  "generated_at": "2026-11-28T14:37:46+00:00",
+  "n_articles": 68,
+  "n_articles_processed": 68,
+  "n_articles_not_events": 57,
   "n_out_of_region": 0,
   "n_event_reports_not_geocoded": 2,
   "n_events": 9,
