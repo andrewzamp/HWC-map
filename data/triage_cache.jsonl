@@ -29,3 +29,4 @@
 {"id": "ddcd04b15609769d", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bear' refers to the real animal."}
 {"id": "252b5b804de62c7d", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bear' refers to the real animal."}
 {"id": "e33166afffb81614", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'coyote' refers to the real animal."}
+{"id": "0f9a578c7a0b4ffc", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal word is present in the headline."}
