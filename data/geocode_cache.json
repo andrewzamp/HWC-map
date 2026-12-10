@@ -69,6 +69,26 @@
    "type": "residential"
   }
  ],
+ "Cinnabar Basin, Montana, United States": [
+  {
+   "addresstype": "residential",
+   "country_code": "us",
+   "display_name": "Cinnabar Basin Road, Corwin Springs, Park County, Montana, United States",
+   "lat": 45.1218906,
+   "lon": -110.8068841,
+   "state": "Montana",
+   "type": "residential"
+  },
+  {
+   "addresstype": "residential",
+   "country_code": "us",
+   "display_name": "Cinnabar Basin Road, Park County, Montana, United States",
+   "lat": 45.1106151,
+   "lon": -110.8516223,
+   "state": "Montana",
+   "type": "residential"
+  }
+ ],
  "Goldstream Park, British Columbia, Canada": [
   {
    "addresstype": "park",

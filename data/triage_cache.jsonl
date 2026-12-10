@@ -30,3 +30,15 @@
 {"id": "252b5b804de62c7d", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bear' refers to the real animal."}
 {"id": "e33166afffb81614", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'coyote' refers to the real animal."}
 {"id": "0f9a578c7a0b4ffc", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal word is present in the headline."}
+{"id": "538df8f661529c25", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'Bear' refers to the real animal."}
+{"id": "11ed05cc0379c39f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bear' refers to the real animal."}
+{"id": "7f04f2a14088d804", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'mountain lion' refers to a real wild carnivore."}
+{"id": "a3d459ed91ec9e9e", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be relevant if there were mentions of wildlife affected by coastal erosion."}
+{"id": "ce74d1aa71e1eb43", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bears' refers to the real animal."}
+{"id": "625b793252a36b46", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to black bears, which are real wild carnivores."}
+{"id": "8b355f081ca46ef3", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bear' refers to the real animal."}
+{"id": "d0f6a7b2d9f6623c", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to black bears, which are real wild carnivores."}
+{"id": "13ca74984f40e21e", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to bears, which are real wild carnivores."}
+{"id": "8610a28abfa6c9f7", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bears' refers to the real animal."}
+{"id": "3a04742879a91b6f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bears' refers to the real animal."}
+{"id": "65d5c78740348f48", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any animal, but a wild carnivore (moose) could be involved in the context of the AR-15 case related to wildlife management or hunting laws."}

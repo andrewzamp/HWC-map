@@ -1,13 +1,13 @@
 {
  "type": "FeatureCollection",
  "metadata": {
-  "generated_at": "2026-12-09T19:20:05+00:00",
-  "n_articles": 69,
-  "n_articles_processed": 69,
-  "n_articles_not_events": 58,
+  "generated_at": "2026-12-10T21:26:52+00:00",
+  "n_articles": 97,
+  "n_articles_processed": 97,
+  "n_articles_not_events": 85,
   "n_out_of_region": 0,
   "n_event_reports_not_geocoded": 2,
-  "n_events": 9,
+  "n_events": 10,
   "dedup": {
    "max_distance_km": 30,
    "max_days_apart": 3
@@ -553,6 +553,66 @@
       "publisher": "Global News",
       "published": "2026-06-17T07:00:00+00:00",
       "source": "googlenews"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.8068841,
+     45.1218906
+    ]
+   },
+   "properties": {
+    "animal_name": "oso negro",
+    "taxon": "American black bear",
+    "taxon_scientific": "Ursus americanus",
+    "taxon_rank": "species",
+    "taxon_group": "Bears",
+    "taxon_family": "Ursidae",
+    "taxon_check": "disagree",
+    "taxon_llm": "cougar",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "physical attack",
+     "non-contact encounter"
+    ],
+    "primary_conflict_type": "physical attack",
+    "human_activity": "hunting or trapping",
+    "human_outcome": "injured",
+    "n_people_injured": 1,
+    "n_people_killed": null,
+    "domestic_animal_type": "unknown",
+    "domestic_animal_outcome": "not applicable",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "no action",
+    "location_name": "Cinnabar Basin",
+    "admin1": "Montana",
+    "country": "United States",
+    "geocode_level": "place",
+    "geocode_match": "Cinnabar Basin Road, Corwin Springs, Park County, Montana, United States",
+    "summary": "On November 28, 2022, a grizzly bear attacked a hunter near the Cinnabar Basin in Montana, severely injuring him. The bear was not shot, and the hunter used bear spray to deter the bear.",
+    "confidence": "high",
+    "event_date_precision": "day",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "11ed05cc0379c39f",
+    "date": "2022-11-28",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "FWP staff conclude field investigation following bear attack of MSU student",
+      "url": "http://www.lewistownnews.com/townnews/hunting/fwp-staff-conclude-field-investigation-following-bear-attack-of-msu-student/article_30c9b20b-807c-468b-bcd3-68904e4ee407.html",
+      "publisher": "lewistownnews.com",
+      "published": "2026-12-03T21:30:00+00:00",
+      "source": "gdelt"
      }
     ]
    }
