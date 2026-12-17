@@ -1,13 +1,13 @@
 {
  "type": "FeatureCollection",
  "metadata": {
-  "generated_at": "2026-12-16T16:19:18+00:00",
-  "n_articles": 105,
-  "n_articles_processed": 105,
-  "n_articles_not_events": 93,
+  "generated_at": "2026-12-17T12:07:06+00:00",
+  "n_articles": 113,
+  "n_articles_processed": 113,
+  "n_articles_not_events": 99,
   "n_out_of_region": 0,
   "n_event_reports_not_geocoded": 2,
-  "n_events": 10,
+  "n_events": 11,
   "dedup": {
    "max_distance_km": 30,
    "max_days_apart": 3
@@ -24,6 +24,73 @@
   }
  },
  "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.5026332,
+     27.5917851
+    ]
+   },
+   "properties": {
+    "animal_name": "raccoon",
+    "taxon": "raccoon",
+    "taxon_scientific": "Procyon lotor",
+    "taxon_rank": "species",
+    "taxon_group": "Raccoons & coatis",
+    "taxon_family": "Procyonidae",
+    "taxon_check": "agree",
+    "taxon_llm": "raccoon",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "physical attack",
+     "disease exposure (e.g. rabies)"
+    ],
+    "primary_conflict_type": "physical attack",
+    "human_activity": "at home or on own property",
+    "human_outcome": "killed",
+    "n_people_injured": null,
+    "n_people_killed": 1,
+    "domestic_animal_type": "pets",
+    "domestic_animal_outcome": "killed",
+    "rabies_status": "tested negative",
+    "animal_outcome": "killed by authorities",
+    "location_name": "Highland County",
+    "admin1": "Florida",
+    "country": "United States",
+    "geocode_level": "place",
+    "geocode_match": "Highland County EMS Department Station, Wilhite Street, Avon Park, Highlands County, Florida, 33825, United States",
+    "summary": "A raccoon attacked a 4-month-old baby at a daycare in Highland County, Florida, resulting in the baby's death. The raccoon was euthanized and tested negative for rabies.",
+    "confidence": "high",
+    "event_date_precision": "day",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "1f8a906d45f2c223",
+    "date": "2026-12-12",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 2,
+    "sources": [
+     {
+      "title": "Baby Mauled By Raccoon At Avon Park Daycare | Vero Patriot",
+      "url": "https://veropatriot.iheart.com/featured/florida-news/content/2026-12-14-baby-mauled-by-raccoon-at-avon-park-daycare/",
+      "publisher": "veropatriot.iheart.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "source": "gdelt"
+     },
+     {
+      "title": "Suspect in Florida daycare raccoon attack breaks down in 1st court appearance",
+      "url": "https://abc7chicago.com/story/suspect-florida-daycare-raccoon-attack-breaks-down-1st-court-appearance/20169206/",
+      "publisher": "abc7chicago.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
   {
    "type": "Feature",
    "geometry": {

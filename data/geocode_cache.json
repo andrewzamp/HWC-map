@@ -1,4 +1,24 @@
 {
+ "Avon Park, Florida, United States": [
+  {
+   "addresstype": "village",
+   "country_code": "us",
+   "display_name": "Avon Park, Highlands County, Florida, 33825, United States",
+   "lat": 27.5957309,
+   "lon": -81.5021929,
+   "state": "Florida",
+   "type": "administrative"
+  },
+  {
+   "addresstype": "hamlet",
+   "country_code": "us",
+   "display_name": "Avon Park, Dania Beach, Broward County, Florida, 33312, United States",
+   "lat": 26.065644,
+   "lon": -80.1769909,
+   "state": "Florida",
+   "type": "hamlet"
+  }
+ ],
  "B.C. provincial park, British Columbia, Canada": [],
  "B.C., British Columbia, Canada": [
   {
@@ -101,6 +121,35 @@
   }
  ],
  "Goldstream Park, unknown, Canada": [],
+ "Highland County, Florida, United States": [
+  {
+   "addresstype": "emergency",
+   "country_code": "us",
+   "display_name": "Highland County EMS Department Station, Wilhite Street, Avon Park, Highlands County, Florida, 33825, United States",
+   "lat": 27.5917851,
+   "lon": -81.5026332,
+   "state": "Florida",
+   "type": "ambulance_station"
+  },
+  {
+   "addresstype": "emergency",
+   "country_code": "us",
+   "display_name": "Highland County EMS Department Station, Wilhite Street, Avon Park, Highlands County, Florida, 33825, United States",
+   "lat": 27.591828,
+   "lon": -81.5027086,
+   "state": "Florida",
+   "type": "ambulance_station"
+  },
+  {
+   "addresstype": "amenity",
+   "country_code": "us",
+   "display_name": "Polk County Sheriff's Office Community Policing Unit Highland Park Manor, Karen Street, Polk County, Florida, 33853, United States",
+   "lat": 27.8726348,
+   "lon": -81.5535235,
+   "state": "Florida",
+   "type": "police"
+  }
+ ],
  "Lake Tahoe, United States": [
   {
    "addresstype": "lake",

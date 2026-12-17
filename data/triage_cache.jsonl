@@ -42,3 +42,6 @@
 {"id": "8610a28abfa6c9f7", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bears' refers to the real animal."}
 {"id": "3a04742879a91b6f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bears' refers to the real animal."}
 {"id": "65d5c78740348f48", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any animal, but a wild carnivore (moose) could be involved in the context of the AR-15 case related to wildlife management or hunting laws."}
+{"id": "1f8a906d45f2c223", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'raccoon' refers to the real animal involved in the attack."}
+{"id": "de754235a153e325", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'raccoon' refers to the real animal involved in the incident."}
+{"id": "6dfe7586747f0069", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'raccoon' refers to a real wild carnivore."}
