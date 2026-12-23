@@ -19,6 +19,17 @@
    "type": "hamlet"
   }
  ],
+ "Avon Park, Highlands County, Florida, Florida, United States": [
+  {
+   "addresstype": "village",
+   "country_code": "us",
+   "display_name": "Avon Park, Highlands County, Florida, 33825, United States",
+   "lat": 27.5957309,
+   "lon": -81.5021929,
+   "state": "Florida",
+   "type": "administrative"
+  }
+ ],
  "B.C. provincial park, British Columbia, Canada": [],
  "B.C., British Columbia, Canada": [
   {
