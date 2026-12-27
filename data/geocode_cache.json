@@ -42,6 +42,7 @@
    "type": "terrace"
   }
  ],
+ "Boundary Dam area, Saskatchewan, Canada": [],
  "British Columbia, Canada": [
   {
    "addresstype": "state",
@@ -264,6 +265,17 @@
    "lat": 35.2472869,
    "lon": -97.59976,
    "state": "Oklahoma",
+   "type": "administrative"
+  }
+ ],
+ "Saskatchewan, Canada": [
+  {
+   "addresstype": "state",
+   "country_code": "ca",
+   "display_name": "Saskatchewan, Canada",
+   "lat": 55.5321257,
+   "lon": -106.141224,
+   "state": "Saskatchewan",
    "type": "administrative"
   }
  ],

@@ -1,13 +1,13 @@
 {
  "type": "FeatureCollection",
  "metadata": {
-  "generated_at": "2026-12-26T12:02:18+00:00",
-  "n_articles": 118,
-  "n_articles_processed": 118,
+  "generated_at": "2026-12-27T12:13:21+00:00",
+  "n_articles": 119,
+  "n_articles_processed": 119,
   "n_articles_not_events": 103,
   "n_out_of_region": 0,
   "n_event_reports_not_geocoded": 2,
-  "n_events": 12,
+  "n_events": 13,
   "dedup": {
    "max_distance_km": 30,
    "max_days_apart": 3
@@ -24,6 +24,65 @@
   }
  },
  "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.141224,
+     55.5321257
+    ]
+   },
+   "properties": {
+    "animal_name": "coyote",
+    "taxon": "coyote",
+    "taxon_scientific": "Canis latrans",
+    "taxon_rank": "species",
+    "taxon_group": "Wolves, coyotes & foxes",
+    "taxon_family": "Canidae",
+    "taxon_check": "agree",
+    "taxon_llm": "coyote",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "livestock or pet depredation"
+    ],
+    "primary_conflict_type": "livestock or pet depredation",
+    "human_activity": "walking a pet",
+    "human_outcome": "not applicable",
+    "n_people_injured": null,
+    "n_people_killed": null,
+    "domestic_animal_type": "pets",
+    "domestic_animal_outcome": "injured",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "no action",
+    "location_name": "Boundary Dam area",
+    "admin1": "Saskatchewan",
+    "country": "Canada",
+    "geocode_level": "admin1",
+    "geocode_match": "Saskatchewan, Canada",
+    "summary": "A four-year-old dog named Nova was severely injured in what her owner believes was a coyote attack near the Boundary Dam area in Saskatchewan, Canada. The dog is recovering from surgery after suffering multiple bite wounds and other injuries.",
+    "confidence": "medium",
+    "event_date_precision": "unknown",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "ea1c89ac498723f0",
+    "date": "2026-12-26",
+    "date_is_publication_date": true,
+    "date_source": "gdelt_seendate",
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Nova survives suspected coyote attack as community rallies to help - DiscoverEstevan . com - Local news , Weather , Sports , Free Classifieds and Business Listings for the Estevan , Saskatchewan",
+      "url": "https://discoverestevan.com/articles/nova-survives-suspected-coyote-attack-as-community-rallies-to-help",
+      "publisher": "discoverestevan.com",
+      "published": "2026-12-26T23:00:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
   {
    "type": "Feature",
    "geometry": {
