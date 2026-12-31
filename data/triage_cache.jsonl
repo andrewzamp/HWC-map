@@ -51,3 +51,21 @@
 {"id": "ea1c89ac498723f0", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions a suspected coyote attack, which refers to a real wild carnivore."}
 {"id": "a30e0c286256364a", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'jaguar' refers to the real animal."}
 {"id": "1c1b29573e96c1d2", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'jaguar' refers to the real animal."}
+{"id": "ac8f68c6c911e68a", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved."}
+{"id": "c89755ddce8bfa1c", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved, and could include any type of animal, not necessarily wild carnivores."}
+{"id": "87dfd547a73fcd24", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions 'animal stories', which likely involves real animals."}
+{"id": "9f9c0b114f446970", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved."}
+{"id": "f4c74ea92ea5cf09", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved, and the outlet is about the SPCA, which deals with domestic animals, not wild carnivores."}
+{"id": "7d36b5d85f4dbad9", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific enough to determine if wild carnivores are involved."}
+{"id": "81ee19ab12cc9b08", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific enough to determine if wild carnivores are involved."}
+{"id": "29bb5cda023559e5", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores."}
+{"id": "48fc15e596189fb8", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific to them."}
+{"id": "415594ec2a46244f", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but the context involves the SPCA, which often deals with animals."}
+{"id": "27664f4305e0bb32", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could involve wild carnivores, but does not specify any particular animal."}
+{"id": "280b09a10496e879", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved, and could include any type of animal, not necessarily wild carnivores."}
+{"id": "de1da36146ebdb95", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved, and could include any type of animal, not necessarily wild carnivores."}
+{"id": "3b1e506666a6fd4f", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include wild carnivores, but it is not specific to them."}
+{"id": "5d0909e470158175", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' but does not specify which animals are involved."}
+{"id": "b8bb1899bca099f9", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include wild carnivores, but it is a listicle and does not specify any particular animal or conflict."}
+{"id": "07a15e302e746b32", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific to them."}
+{"id": "c817b68524fad691", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific enough to determine if wild carnivores are involved."}
