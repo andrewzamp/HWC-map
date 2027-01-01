@@ -69,3 +69,56 @@
 {"id": "b8bb1899bca099f9", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include wild carnivores, but it is a listicle and does not specify any particular animal or conflict."}
 {"id": "07a15e302e746b32", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific to them."}
 {"id": "c817b68524fad691", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'animal stories' which could include stories about wild carnivores, but it is not specific enough to determine if wild carnivores are involved."}
+{"id": "c79d06c8a64ad0a1", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be relevant if the biggest stories involved wild carnivores."}
+{"id": "300b1a633284d43e", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but the context could involve wildlife."}
+{"id": "e6e9e0250fe2a4b0", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'raccoon' refers to the real animal involved in the incident."}
+{"id": "06ff3404bd8427b3", "extraction_version": 6, "verdict": "unsure", "reasoning": "The word 'critter' refers to animals in general, but it is too vague to determine if it specifically refers to wild carnivores."}
+{"id": "f5c0de3972dfc174", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bears' refers to the real animal."}
+{"id": "4f996ceb25a9d37e", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'wolf' refers to the real animal."}
+{"id": "49f488b949246b9a", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions no animal, but it could be about wildlife if it involved unexplained attacks or sightings."}
+{"id": "6b4288cbf5753370", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be related to wildlife as the story is about defining events in a region."}
+{"id": "a4c596ba14137567", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, and it appears to be a generic news roundup."}
+{"id": "2842821d845cd97b", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be relevant if there were wildlife conflicts in St. Louis Park during 2026."}
+{"id": "51b7ca376e5c3ea7", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any specific animal, but it could be related to wildlife in general, which may include wild carnivores."}
+{"id": "303c4ce651b9a74c", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions 'mountain lion', which refers to a real wild carnivore."}
+{"id": "095a45a736199d7b", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions 'predator' which refers to real wild carnivores."}
+{"id": "63fdf74f270d7609", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'jaguar' refers to the real animal."}
+{"id": "da25492745474841", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, and it is a list of stories, not specifically about wildlife."}
+{"id": "fae8a86b3897b987", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'cougar' refers to a real wild carnivore."}
+{"id": "dd26b7091e3d4520", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but wildlife is mentioned, which could involve wild carnivores."}
+{"id": "9c743f3a58d45f2b", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'wolf' refers to the real animal."}
+{"id": "601748f520ed753e", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but the headline suggests a story about living with nature, which could involve wildlife encounters."}
+{"id": "f05524a03279effc", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named and the headline refers to a list of news stories, not a specific event involving animals."}
+{"id": "b99e3d674a981a45", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be related to wildlife conservation efforts involving wild carnivores."}
+{"id": "c0463ccfe35aa5f2", "extraction_version": 6, "verdict": "unsure", "reasoning": "An alligator is a real animal, though not a wild carnivore, and could be involved in the story."}
+{"id": "1825a2160d75ba5c", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'Bear' refers to the real animal."}
+{"id": "6c16587bbe12b909", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be related to wildlife events."}
+{"id": "f52f062d3b25941d", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any animal, but 'Otter' is a real animal, so it could be relevant."}
+{"id": "f9276c876c0e72f6", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be relevant if the stories include wildlife conflicts."}
+{"id": "ae93e2219ae344c7", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions 'wildlife' which could involve wild carnivores, but it is not specific."}
+{"id": "bb9767ae0fcb7bba", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but 'fox' could be involved as it is a common surname and place name in the area."}
+{"id": "d9a60036ed709909", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any animal, but a fox outlet is involved."}
+{"id": "e35100f6b24b3a42", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be relevant if there were wildlife events in June 2026."}
+{"id": "26b923cedc499f98", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'cougar' refers to the real wild carnivore puma/león de montaña."}
+{"id": "b70e667944068ce5", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'mountain lion' refers to a real wild carnivore."}
+{"id": "45595c2866af633f", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but a dog could be involved in the conflict."}
+{"id": "35da8c6cf00b3a5d", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions animals testing positive for rabies, which likely refers to wild carnivores."}
+{"id": "159c3ede747109cd", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'jaguar' refers to the real animal."}
+{"id": "0aa058167e96d280", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal named but could be involved as the DNR is studying deer."}
+{"id": "24e164fdb10f6f47", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not specify any particular animal, but it suggests a general topic of human-wildlife conflict which could involve wild carnivores."}
+{"id": "9896e3c81b19301d", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to Mexican gray wolves, which are real wild carnivores."}
+{"id": "4557f9e92b609b8f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to Mexican gray wolves, which are real wild carnivores."}
+{"id": "3ee01d90190c45d2", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to a real wild animal, desert bighorn sheep."}
+{"id": "4fc98e6644f76c01", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named and the headline does not mention any potential involvement of animals."}
+{"id": "95044f082bf9fe4a", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to wolves, which are real wild carnivores."}
+{"id": "159ceb849f4c7ed9", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'cougar' refers to the real animal, a wild carnivore."}
+{"id": "6fbb0cd72a00a014", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be related to wildlife issues."}
+{"id": "edae53b15bc2efb5", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but deer hunting regulations could involve deer, a wild carnivore's prey."}
+{"id": "a2b30fea8c92c166", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be related to wildlife events that occurred in 2026."}
+{"id": "92e169eaeeae8d15", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'wolf' refers to the real animal."}
+{"id": "03cf7886473cf70f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions 'wildlife' which refers to real animals, including wild carnivores."}
+{"id": "4e3dc4a6a8f32901", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'bear' refers to the real animal."}
+{"id": "c5ed967455a68693", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, and it appears to be a generic title for a news article or blog post."}
+{"id": "3c3844740b0ab1e4", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to wolves, which are real wild carnivores."}
+{"id": "1982ad530e861f12", "extraction_version": 6, "verdict": "relevant", "reasoning": "Bison are not wild carnivores, but the headline mentions wolves, which are wild carnivores."}
+{"id": "b1ea8ea1475b94a4", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions wildlife, which could include wild carnivores."}

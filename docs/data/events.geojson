@@ -1,13 +1,13 @@
 {
  "type": "FeatureCollection",
  "metadata": {
-  "generated_at": "2026-12-31T13:44:54+00:00",
-  "n_articles": 140,
-  "n_articles_processed": 140,
-  "n_articles_not_events": 124,
+  "generated_at": "2027-01-01T14:53:49+00:00",
+  "n_articles": 290,
+  "n_articles_processed": 290,
+  "n_articles_not_events": 264,
   "n_out_of_region": 0,
   "n_event_reports_not_geocoded": 2,
-  "n_events": 13,
+  "n_events": 21,
   "dedup": {
    "max_distance_km": 30,
    "max_days_apart": 3
@@ -24,6 +24,244 @@
   }
  },
  "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.638757,
+     47.3752671
+    ]
+   },
+   "properties": {
+    "animal_name": "grizzly bear",
+    "taxon": "brown bear",
+    "taxon_scientific": "Ursus arctos",
+    "taxon_rank": "species",
+    "taxon_group": "Bears",
+    "taxon_family": "Ursidae",
+    "taxon_check": "disagree",
+    "taxon_llm": "cougar",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "physical attack",
+     "non-contact encounter"
+    ],
+    "primary_conflict_type": "physical attack",
+    "human_activity": "hiking or recreation",
+    "human_outcome": "killed",
+    "n_people_injured": null,
+    "n_people_killed": 1,
+    "domestic_animal_type": "pets",
+    "domestic_animal_outcome": "injured",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "killed by a person in defence",
+    "location_name": "Cedar Flats Trail Complex near Columbia Falls",
+    "admin1": "Montana",
+    "country": "United States",
+    "geocode_level": "admin1",
+    "geocode_match": "Montana, United States",
+    "summary": "In 2026, the Flathead Valley experienced several grizzly bear encounters, including a fatal attack on a 33-year-old Florida man in Glacier National Park and a non-contact encounter where a woman was seriously injured while walking her dog near Columbia Falls.",
+    "confidence": "medium",
+    "event_date_precision": "month",
+    "multiple_events": true,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "c79d06c8a64ad0a1",
+    "date": "2026-12-31",
+    "date_is_publication_date": true,
+    "date_source": "gdelt_seendate",
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Looking Back at the Flathead Valley Biggest Stories of 2026",
+      "url": "https://www.kpax.com/news/local-news/flathead-county/deputy-killed-grizzly-attacks-presidential-rally-the-flathead-valleys-top-stories-of-2026",
+      "publisher": "kpax.com",
+      "published": "2026-12-31T23:00:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.8596028,
+     46.3996069
+    ]
+   },
+   "properties": {
+    "animal_name": "wolf",
+    "taxon": "gray wolf",
+    "taxon_scientific": "Canis lupus",
+    "taxon_rank": "species",
+    "taxon_group": "Wolves, coyotes & foxes",
+    "taxon_family": "Canidae",
+    "taxon_check": "agree",
+    "taxon_llm": "gray wolf",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "livestock or pet depredation"
+    ],
+    "primary_conflict_type": "livestock or pet depredation",
+    "human_activity": "working",
+    "human_outcome": "not applicable",
+    "n_people_injured": null,
+    "n_people_killed": null,
+    "domestic_animal_type": "livestock",
+    "domestic_animal_outcome": "killed",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "killed by authorities",
+    "location_name": "eastern Montana",
+    "admin1": "Montana",
+    "country": "United States",
+    "geocode_level": "place",
+    "geocode_match": "Eastern Montana Fairgrounds, Custer County, Montana, United States",
+    "summary": "A wolf was shot by a federal crew in eastern Montana due to repeated livestock attacks, and later DNA testing was conducted to determine the species.",
+    "confidence": "medium",
+    "event_date_precision": "unknown",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "92e169eaeeae8d15",
+    "date": "2026-12-31",
+    "date_is_publication_date": true,
+    "date_source": "gdelt_seendate",
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Federal Helicopter Crew Shot a  Wolf  in Eastern Montana . DNA Said Otherwise . – Montana Outdoor",
+      "url": "https://www.montanaoutdoor.com/2026/12/federal-helicopter-crew-shot-a-wolf-in-eastern-montana-dna-said-otherwise/",
+      "publisher": "montanaoutdoor.com",
+      "published": "2026-12-31T19:45:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.0521659,
+     32.8282693
+    ]
+   },
+   "properties": {
+    "animal_name": "mountain lion",
+    "taxon": "cougar",
+    "taxon_scientific": "Puma concolor",
+    "taxon_rank": "species",
+    "taxon_group": "Wild cats",
+    "taxon_family": "Felidae",
+    "taxon_check": "agree",
+    "taxon_llm": "cougar",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "vehicle collision"
+    ],
+    "primary_conflict_type": "vehicle collision",
+    "human_activity": "unknown",
+    "human_outcome": "not applicable",
+    "n_people_injured": null,
+    "n_people_killed": null,
+    "domestic_animal_type": "unknown",
+    "domestic_animal_outcome": "not applicable",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "killed by vehicle",
+    "location_name": "Mission Trails",
+    "admin1": "California",
+    "country": "United States",
+    "geocode_level": "place",
+    "geocode_match": "Mission Trails Regional Park, San Diego, San Diego County, California, United States",
+    "summary": "In September 2026, a young mountain lion was hit and killed by a vehicle while crossing a road in Mission Trails, a natural oasis in the San Carlos neighborhood of San Diego, California.",
+    "confidence": "high",
+    "event_date_precision": "month",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "ae93e2219ae344c7",
+    "date": "2026-12-30",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Mission Times Courier top 5 articles in 2026 – tragedy , development , wildlife",
+      "url": "https://timesofsandiego.com/life/2026/12/30/mission-times-courier-top-5-articles-in-2026/",
+      "publisher": "timesofsandiego.com",
+      "published": "2026-12-30T20:00:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.714358,
+     39.4225192
+    ]
+   },
+   "properties": {
+    "animal_name": "mountain lion",
+    "taxon": "cougar",
+    "taxon_scientific": "Puma concolor",
+    "taxon_rank": "species",
+    "taxon_group": "Wild cats",
+    "taxon_family": "Felidae",
+    "taxon_check": "agree",
+    "taxon_llm": "cougar",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "livestock or pet depredation",
+     "animal in human settlement"
+    ],
+    "primary_conflict_type": "livestock or pet depredation",
+    "human_activity": "hunting or trapping",
+    "human_outcome": "not applicable",
+    "n_people_injured": null,
+    "n_people_killed": null,
+    "domestic_animal_type": "livestock",
+    "domestic_animal_outcome": "killed",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "killed by authorities",
+    "location_name": "Pace Canyon, Price area",
+    "admin1": "Utah",
+    "country": "United States",
+    "geocode_level": "admin1",
+    "geocode_match": "Utah, United States",
+    "summary": "The article describes a mountain lion (cougar) that was causing livestock depredation in the Price area of Utah. The author hunted and killed the lion, which had been a persistent threat to local ranchers.",
+    "confidence": "medium",
+    "event_date_precision": "unknown",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "b70e667944068ce5",
+    "date": "2026-12-29",
+    "date_is_publication_date": true,
+    "date_source": "gdelt_seendate",
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "I Bow Hunted the Notorious Mountain Lion of Pace Canyon",
+      "url": "https://www.outdoorlife.com/hunting/i-bow-hunted-the-notorious-mountain-lion-of-pace-canyon/",
+      "publisher": "outdoorlife.com",
+      "published": "2026-12-29T21:45:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
   {
    "type": "Feature",
    "geometry": {
@@ -511,6 +749,66 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -125.002441,
+     55.001251
+    ]
+   },
+   "properties": {
+    "animal_name": "grizzly bears",
+    "taxon": "brown bear",
+    "taxon_scientific": "Ursus arctos",
+    "taxon_rank": "species",
+    "taxon_group": "Bears",
+    "taxon_family": "Ursidae",
+    "taxon_check": "disagree",
+    "taxon_llm": "gray wolf",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "physical attack",
+     "animal in human settlement"
+    ],
+    "primary_conflict_type": "physical attack",
+    "human_activity": "unknown",
+    "human_outcome": "killed",
+    "n_people_injured": null,
+    "n_people_killed": 4,
+    "domestic_animal_type": "unknown",
+    "domestic_animal_outcome": "unknown",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "killed by authorities",
+    "location_name": "B.C.",
+    "admin1": null,
+    "country": "Canada",
+    "geocode_level": "admin1",
+    "geocode_match": "British Columbia, Canada",
+    "summary": "Four grizzly bears were killed in British Columbia to protect the public after they were involved in a deadly attack on a mother and daughter.",
+    "confidence": "medium",
+    "event_date_precision": "day",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "6c16587bbe12b909",
+    "date": "2026-10-28",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Year in review : A look at events in November 2026 – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/canada/2027/01/01/year-in-review-a-look-at-events-in-november-2026-3",
+      "publisher": "winnipegfreepress.com",
+      "published": "2027-01-01T08:15:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -120.0503528,
      39.0885405
     ]
@@ -629,6 +927,73 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -79.0392919,
+     35.6729639
+    ]
+   },
+   "properties": {
+    "animal_name": "Dolly",
+    "taxon": "unidentified bears",
+    "taxon_scientific": null,
+    "taxon_rank": "family",
+    "taxon_group": "Bears",
+    "taxon_family": "Ursidae",
+    "taxon_check": "llm more specific (not supported by text)",
+    "taxon_llm": "American black bear",
+    "taxon_evidence_source": "text scan",
+    "n_animals": null,
+    "conflict_types": [
+     "physical attack",
+     "property damage"
+    ],
+    "primary_conflict_type": "physical attack",
+    "human_activity": "at home or on own property",
+    "human_outcome": "injured",
+    "n_people_injured": 1,
+    "n_people_killed": null,
+    "domestic_animal_type": "pets",
+    "domestic_animal_outcome": "killed",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "unknown",
+    "location_name": "Beaverdam Valley neighborhood, Asheville",
+    "admin1": "North Carolina",
+    "country": "United States",
+    "geocode_level": "admin1",
+    "geocode_match": "North Carolina, United States",
+    "summary": "In August 2026, a female bear named Dolly broke into an Asheville woman's home and injured her, killing the woman's goat. The bear was captured and her cubs were relocated, but Dolly was spared and remains at large.",
+    "confidence": "high",
+    "event_date_precision": "month",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "03cf7886473cf70f",
+    "date": "2026-08-01",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 2,
+    "sources": [
+     {
+      "title": "In a changing environment , humans and wildlife come into close quarters",
+      "url": "https://www.wunc.org/2026-12-31/in-a-changing-environment-humans-and-wildlife-come-into-close-quarters",
+      "publisher": "wunc.org",
+      "published": "2026-12-31T16:30:00+00:00",
+      "source": "gdelt"
+     },
+     {
+      "title": "In a changing environment , humans and wildlife come into close quarters | WFAE 90 . 7",
+      "url": "https://www.wfae.org/2026-12-31/in-a-changing-environment-humans-and-wildlife-come-into-close-quarters",
+      "publisher": "wfae.org",
+      "published": "2026-12-31T19:30:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -123.3939079,
      48.4645468
     ]
@@ -731,13 +1096,80 @@
     "date": "2022-12-14",
     "date_is_publication_date": false,
     "date_source": null,
-    "n_reports": 1,
+    "n_reports": 2,
     "sources": [
      {
       "title": "Avon Park raccoon attack : Judge to weigh bond for couple charged in baby death",
       "url": "https://www.fox35orlando.com/news/avon-park-raccoon-attack-judge-weigh-bond-couple-charged-babys-death",
       "publisher": "fox35orlando.com",
       "published": "2026-12-22T18:15:00+00:00",
+      "source": "gdelt"
+     },
+     {
+      "title": "Florida daycare owner whose raccoon fatally mauled baby spending holidays in jail",
+      "url": "https://nypost.com/2026/12/31/us-news/florida-daycare-owner-whose-raccoon-mauled-baby-to-death-stays-in-jail-for-holidays/",
+      "publisher": "nypost.com",
+      "published": "2026-12-31T21:30:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.755997,
+     36.7014631
+    ]
+   },
+   "properties": {
+    "animal_name": "black bears",
+    "taxon": "American black bear",
+    "taxon_scientific": "Ursus americanus",
+    "taxon_rank": "species",
+    "taxon_group": "Bears",
+    "taxon_family": "Ursidae",
+    "taxon_check": "agree",
+    "taxon_llm": "American black bear",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "property damage",
+     "food attractant"
+    ],
+    "primary_conflict_type": "property damage",
+    "human_activity": "unknown",
+    "human_outcome": "not applicable",
+    "n_people_injured": null,
+    "n_people_killed": null,
+    "domestic_animal_type": "pets",
+    "domestic_animal_outcome": "killed",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "no action",
+    "location_name": "Simi Valley, Thousand Oaks, Westlake Village",
+    "admin1": "California",
+    "country": "United States",
+    "geocode_level": "admin1",
+    "geocode_match": "California, United States",
+    "summary": "A black bear in California was spotted in multiple locations, including a hot tub in a suburb, and was found rummaging through trash and attacking chickens in different neighborhoods. The bear had a tracking collar, indicating prior interactions with human environments.",
+    "confidence": "medium",
+    "event_date_precision": "month",
+    "multiple_events": true,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "f5c0de3972dfc174",
+    "date": "2022-11-30",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Black bears are everywhere in California . Can we all live together ? ",
+      "url": "https://www.aol.com/articles/black-bears-everywhere-california-live-140052000.html",
+      "publisher": "aol.com",
+      "published": "2026-12-31T16:30:00+00:00",
       "source": "gdelt"
      }
     ]
@@ -798,6 +1230,65 @@
       "url": "http://www.lewistownnews.com/townnews/hunting/fwp-staff-conclude-field-investigation-following-bear-attack-of-msu-student/article_30c9b20b-807c-468b-bcd3-68904e4ee407.html",
       "publisher": "lewistownnews.com",
       "published": "2026-12-03T21:30:00+00:00",
+      "source": "gdelt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.638757,
+     47.3752671
+    ]
+   },
+   "properties": {
+    "animal_name": "oso negro",
+    "taxon": "American black bear",
+    "taxon_scientific": "Ursus americanus",
+    "taxon_rank": "species",
+    "taxon_group": "Bears",
+    "taxon_family": "Ursidae",
+    "taxon_check": "disagree",
+    "taxon_llm": "gray wolf",
+    "taxon_evidence_source": "animal name",
+    "n_animals": null,
+    "conflict_types": [
+     "physical attack"
+    ],
+    "primary_conflict_type": "physical attack",
+    "human_activity": "hunting or trapping",
+    "human_outcome": "injured",
+    "n_people_injured": null,
+    "n_people_killed": null,
+    "domestic_animal_type": "unknown",
+    "domestic_animal_outcome": "unknown",
+    "rabies_status": "not mentioned",
+    "animal_outcome": "no action",
+    "location_name": "Paradise Valley, Cutler Lake area, near Old Yellowstone Trail South",
+    "admin1": "Montana",
+    "country": "United States",
+    "geocode_level": "admin1",
+    "geocode_match": "Montana, United States",
+    "summary": "Dawson Hoaglin was mauled by a grizzly bear while hunting in Paradise Valley, Montana, and was hospitalized for two weeks before being released from the University of Utah Hospital.",
+    "confidence": "high",
+    "event_date_precision": "day",
+    "multiple_events": false,
+    "text_source": "fulltext",
+    "llm_model": "qwen2.5:7b-instruct",
+    "event_id": "1825a2160d75ba5c",
+    "date": "2022-11-28",
+    "date_is_publication_date": false,
+    "date_source": null,
+    "n_reports": 1,
+    "sources": [
+     {
+      "title": "Bear attack survivor Dawson Hoaglin released from Utah hospital , returns home",
+      "url": "https://www.kulr8.com/bozeman/bear-attack-survivor-dawson-hoaglin-released-from-utah-hospital-returns-home/article_9c66e930-f57d-5f6d-a2a6-de0decba9a94.html",
+      "publisher": "kulr8.com",
+      "published": "2026-12-29T06:15:00+00:00",
       "source": "gdelt"
      }
     ]

@@ -42,6 +42,18 @@
    "type": "terrace"
   }
  ],
+ "B.C., Canada": [
+  {
+   "addresstype": "state",
+   "country_code": "ca",
+   "display_name": "British Columbia, Canada",
+   "lat": 55.001251,
+   "lon": -125.002441,
+   "state": "British Columbia",
+   "type": "administrative"
+  }
+ ],
+ "Beaverdam Valley neighborhood, Asheville, North Carolina, United States": [],
  "Boundary Dam area, Saskatchewan, Canada": [],
  "British Columbia, Canada": [
   {
@@ -54,6 +66,18 @@
    "type": "administrative"
   }
  ],
+ "California, United States": [
+  {
+   "addresstype": "state",
+   "country_code": "us",
+   "display_name": "California, United States",
+   "lat": 36.7014631,
+   "lon": -118.755997,
+   "state": "California",
+   "type": "administrative"
+  }
+ ],
+ "Cedar Flats Trail Complex near Columbia Falls, Montana, United States": [],
  "Cerro de la Silla, Mexico": [
   {
    "addresstype": "ridge",
@@ -209,6 +233,64 @@
    "type": "reservoir"
   }
  ],
+ "Mission Trails, California, United States": [
+  {
+   "addresstype": "nature_reserve",
+   "country_code": "us",
+   "display_name": "Mission Trails Regional Park, San Diego, San Diego County, California, United States",
+   "lat": 32.8282693,
+   "lon": -117.0521659,
+   "state": "California",
+   "type": "nature_reserve"
+  },
+  {
+   "addresstype": "park",
+   "country_code": "us",
+   "display_name": "Mission Trails Regional Park, San Carlos, San Diego, San Diego County, California, 92120, United States",
+   "lat": 32.8198788,
+   "lon": -117.0565806,
+   "state": "California",
+   "type": "park"
+  },
+  {
+   "addresstype": "residential",
+   "country_code": "us",
+   "display_name": "Mission Trails Drive, Santee, San Diego County, California, 92119, United States",
+   "lat": 32.8352248,
+   "lon": -117.0361495,
+   "state": "California",
+   "type": "residential"
+  },
+  {
+   "addresstype": "leisure",
+   "country_code": "us",
+   "display_name": "Mission Trails Golf Course, 7380, Golfcrest Place, San Carlos, San Diego, San Diego County, California, 92119, United States",
+   "lat": 32.7965506,
+   "lon": -117.0397761,
+   "state": "California",
+   "type": "golf_course"
+  },
+  {
+   "addresstype": "building",
+   "country_code": "us",
+   "display_name": "Mission Trails Regional Park Visitor and Interpretive Center, 1, Father Junipero Serra Trail, San Carlos, San Diego, San Diego County, California, 92119, United States",
+   "lat": 32.8202168,
+   "lon": -117.0569242,
+   "state": "California",
+   "type": "yes"
+  }
+ ],
+ "Montana, United States": [
+  {
+   "addresstype": "state",
+   "country_code": "us",
+   "display_name": "Montana, United States",
+   "lat": 47.3752671,
+   "lon": -109.638757,
+   "state": "Montana",
+   "type": "administrative"
+  }
+ ],
  "New Mexico, United States": [
   {
    "addresstype": "state",
@@ -268,6 +350,19 @@
    "type": "administrative"
   }
  ],
+ "North Carolina, United States": [
+  {
+   "addresstype": "state",
+   "country_code": "us",
+   "display_name": "North Carolina, United States",
+   "lat": 35.6729639,
+   "lon": -79.0392919,
+   "state": "North Carolina",
+   "type": "administrative"
+  }
+ ],
+ "Pace Canyon, Price area, Utah, United States": [],
+ "Paradise Valley, Cutler Lake area, near Old Yellowstone Trail South, Montana, United States": [],
  "Saskatchewan, Canada": [
   {
    "addresstype": "state",
@@ -279,7 +374,75 @@
    "type": "administrative"
   }
  ],
+ "Simi Valley, Thousand Oaks, Westlake Village, California, United States": [],
+ "Utah, United States": [
+  {
+   "addresstype": "state",
+   "country_code": "us",
+   "display_name": "Utah, United States",
+   "lat": 39.4225192,
+   "lon": -111.714358,
+   "state": "Utah",
+   "type": "administrative"
+  },
+  {
+   "addresstype": "county",
+   "country_code": "us",
+   "display_name": "Utah County, Utah, United States",
+   "lat": 40.177058,
+   "lon": -111.6910719,
+   "state": "Utah",
+   "type": "administrative"
+  }
+ ],
  "Vancouver vape store, British Columbia, Canada": [],
+ "eastern Montana, Montana, United States": [
+  {
+   "addresstype": "fairground",
+   "country_code": "us",
+   "display_name": "Eastern Montana Fairgrounds, Custer County, Montana, United States",
+   "lat": 46.3996069,
+   "lon": -105.8596028,
+   "state": "Montana",
+   "type": "fairground"
+  },
+  {
+   "addresstype": "commercial",
+   "country_code": "us",
+   "display_name": "Eastern Montana Industries, Miles City, Custer County, Montana, United States",
+   "lat": 46.4006201,
+   "lon": -105.8233247,
+   "state": "Montana",
+   "type": "commercial"
+  },
+  {
+   "addresstype": "cemetery",
+   "country_code": "us",
+   "display_name": "Eastern Montana State Veterans Cemetery, Miles City, Custer County, Montana, 59301, United States",
+   "lat": 46.3811136,
+   "lon": -105.8248478,
+   "state": "Montana",
+   "type": "cemetery"
+  },
+  {
+   "addresstype": "building",
+   "country_code": "us",
+   "display_name": "Eastern Montana Community Mental Health Center, 2508, Wilson Street, Miles City, Custer County, Montana, 59301, United States",
+   "lat": 46.3969668,
+   "lon": -105.8287781,
+   "state": "Montana",
+   "type": "yes"
+  },
+  {
+   "addresstype": "building",
+   "country_code": "us",
+   "display_name": "Eastern Montana Fairgrounds Grandstand, Garryowen Road, Custer County, Montana, 59301, United States",
+   "lat": 46.3994102,
+   "lon": -105.8606194,
+   "state": "Montana",
+   "type": "grandstand"
+  }
+ ],
  "highway near B.C. provincial park, British Columbia, Canada": [],
  "lago Tahoe, United States": [
   {
