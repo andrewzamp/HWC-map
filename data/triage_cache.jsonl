@@ -122,3 +122,38 @@
 {"id": "3c3844740b0ab1e4", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline refers to wolves, which are real wild carnivores."}
 {"id": "1982ad530e861f12", "extraction_version": 6, "verdict": "relevant", "reasoning": "Bison are not wild carnivores, but the headline mentions wolves, which are wild carnivores."}
 {"id": "b1ea8ea1475b94a4", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions wildlife, which could include wild carnivores."}
+{"id": "0eb803eb1e17295a", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions 'Mexican wolf', which refers to a real wild carnivore."}
+{"id": "63096e2e9098cf0f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'jaguar' refers to the real animal."}
+{"id": "09c9d6d1d96f8dcd", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline mentions predators, which could refer to wild carnivores, but does not specify any particular animal."}
+{"id": "908d67cdb0520a1a", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any animal, but it could be related to a werewolf, which is a mythical creature."}
+{"id": "2486dd860b9d1a4c", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but a wild carnivore (wolf) could be involved as the Mollie Pack refers to a pack of wolves."}
+{"id": "b5be97ee78c4023c", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could involve wildlife as the Klondike journey likely includes encounters with various animals."}
+{"id": "583af9d92c466fc1", "extraction_version": 6, "verdict": "relevant", "reasoning": "Wolves are real animals, but dragons are mythical creatures and not real animals."}
+{"id": "77a1d1e3bbe9b3c6", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is mentioned in the headline."}
+{"id": "8c0063ee5a5b16ca", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but it could be related to wildlife fatalities."}
+{"id": "1d70253585f164e7", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'wolves' refers to the real animal."}
+{"id": "c5d81a2525fe41f3", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but 'wolves' could be implied in the Mollie Pack saga, which is about a wolf pack in Yellowstone."}
+{"id": "d7ebfd7ec94c1ca2", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but wild horses could be involved."}
+{"id": "25c30cf5e7d80477", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is mentioned in the headline, but it could be related to a wildlife conflict involving a carnivore such as a bear or mountain lion."}
+{"id": "865bb0ac9d7a131d", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'coyote' refers to the real animal."}
+{"id": "d8e3f3d02dc38494", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'wolf' refers to the real animal."}
+{"id": "b9e104b1a4c54419", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline."}
+{"id": "a5fdd4ffecbd2dda", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named and the headline is about remembering famous names, not involving any animals."}
+{"id": "98c969acb518b87e", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named, but the context could involve wildlife due to the publication's focus on outdoor life and hunting."}
+{"id": "317f65186cef3056", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but a bill related to health service could potentially involve wildlife management or carnivores in some contexts."}
+{"id": "01548cd38041900b", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'coyote' refers to a real animal."}
+{"id": "fae89263aaada0a0", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be relevant if there were reports of animal involvement in the historical event."}
+{"id": "53cc204733716ca0", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but it could be related to wild carnivores as it mentions a hill and a potential conflict between two groups, which could involve wildlife management or encounters."}
+{"id": "d007a8c7d1cd9ef5", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'coyote' refers to a real animal, even though the event took place in the United Kingdom, where coyotes are not native."}
+{"id": "17884210bbe58524", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not mention any animal, but it could be related to hunting, which might involve wild carnivores."}
+{"id": "289c2b218db42e1f", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'wolf' refers to the real animal."}
+{"id": "cc092a8ab0d738f0", "extraction_version": 6, "verdict": "unsure", "reasoning": "Moose is a real animal, though it is not a wild carnivore."}
+{"id": "2d7f06a8e874f8f9", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal word is used in the headline."}
+{"id": "aa366ab307541975", "extraction_version": 6, "verdict": "unsure", "reasoning": "The headline does not name any specific animal but mentions wildlife management in a general context."}
+{"id": "2bb52513bd38f988", "extraction_version": 6, "verdict": "relevant", "reasoning": "The headline mentions wolves, which refers to the real animal."}
+{"id": "2df938b6d1cbbfe8", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'fox' refers to the real animal."}
+{"id": "41c692be138a961f", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline, but the story is likely about a TV show set in Yellowstone National Park, which could involve wildlife."}
+{"id": "5a01f321a7360289", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline."}
+{"id": "f605f6f8f6f19ac3", "extraction_version": 6, "verdict": "unsure", "reasoning": "No animal is named in the headline."}
+{"id": "f4634edc420e87c2", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'fox' refers to the real animal, and the headline suggests the animal is involved in an attack on a human."}
+{"id": "23cf6d7f2446cc40", "extraction_version": 6, "verdict": "relevant", "reasoning": "The word 'fox' refers to the real animal, as it is discussing a tradition involving fox hunts."}
